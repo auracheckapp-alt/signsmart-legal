@@ -7,12 +7,13 @@
 <body><main>
   <a class="brand" href="./">SIGNSMART</a>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective November 25, 2026</p>
+  <p class="meta">Effective December 9, 2026</p>
 
   <p class="note">The short version: when you scan a dealer quote, it's sent to Anthropic's Claude AI to be read and
   explained. Our server doesn't keep your quote. Anthropic, which provides the AI, automatically deletes it within 30
   days and doesn't use it to train its models. There are no accounts. Your saved deals, state and settings are stored
-  on your phone.</p>
+  on your phone. The one thing our server keeps is a second-opinion link, and only if you choose to make one: a
+  summary of one deal with personal details removed, for up to 30 days.</p>
 
   <h2>Who we are</h2>
   <p>SignSmart ("we", "us") is a car deal checker app operated by Austin Nieves. Contact us at
@@ -33,11 +34,32 @@
       you share, you can crop or cover those parts before scanning, or paste just the price lines.</li>
   </ul>
 
+  <h2>Second-opinion links</h2>
+  <p>On any deal you can tap <strong>Get a second opinion</strong> to make a read-only web link to send a friend. A link
+  is only created when you tap to share it, after the app shows you a preview of exactly what will be shared.</p>
+  <ul>
+    <li><strong>What's stored:</strong> a summary of that one deal: the car (year, make and model), the deal grade and its
+      reason, the out-the-door total (or, for a lease, the monthly payment and amount due at signing), what you could
+      save, the flagged lines with their amounts and short reasons, and the suggested next steps.</li>
+    <li><strong>What's removed first:</strong> names, addresses, the VIN, phone numbers, email addresses, web addresses
+      and the dealer's name and contact details. The app removes them before anything is uploaded, and our server checks
+      again and removes any it finds. The photo, PDF or text of your quote is never part of a link.</li>
+    <li><strong>How long:</strong> up to 30 days. After that the link stops working and the summary is deleted.</li>
+    <li><strong>Deleting it:</strong> you can delete the link any time from the deal (Get a second opinion → Delete the
+      link). Deleting the deal, or using Settings → Delete all my data, also deletes its link when your phone is online.</li>
+    <li><strong>Not linked to you:</strong> the stored summary isn't linked to your name, email, Apple ID or the app's
+      random ID. Anyone who has the link can open it, so only share it with people you choose.</li>
+    <li><strong>Not used for tracking or ads.</strong> We don't use links or summaries for analytics, profiling,
+      tracking or advertising, and the page has no trackers or cookies.</li>
+  </ul>
+  <p>To limit misuse, the app's random ID is counted toward a daily limit on links made (see Fair-use limits below).
+  That count is kept separately from the summaries.</p>
+
   <h2>Fair-use limits</h2>
   <p>The app creates one random ID on your phone and stores it in the iPhone Keychain. It isn't linked to your name,
   email or Apple ID. The app sends it with each scan so we can apply fair-use limits. Our server, hosted by Cloudflare,
-  keeps a count of scans per ID, counted per step (reading the quote and writing the explanations), with the time of
-  each step, and nothing else: no quote content, name or contact details. We don't keep request logs. Like any website,
+  keeps a count of scans per ID, counted per step (reading the quote and writing the explanations), and of
+  second-opinion links made, with the time of each, and nothing else: no quote content, name or contact details. We don't keep request logs. Like any website,
   Cloudflare processes your IP address to deliver the request. See
   <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
   <p>The same random ID is used for purchases (see below). Because it's stored in the Keychain, it stays on your iPhone
@@ -46,7 +68,13 @@
   <h2>What stays on your phone</h2>
   <p>Your state, your onboarding answers, deals you save and your settings are stored only on your device. We don't keep
   them on our server. Your state and first-car answer are sent with each scan, as described above, and aren't stored.
-  The Rate Check runs entirely on your phone; the credit range and rate you enter aren't sent anywhere.</p>
+  The Rate Check runs entirely on your phone, including the pre-approval comparison and refinance estimates; the
+  credit range, rates and amounts you enter aren't sent anywhere.</p>
+
+  <h2>Reminders</h2>
+  <p>If you turn them on, reminders (such as a nudge when a dealer hasn't replied, or a reminder 6 months after you sign
+  to check whether you could refinance) are local notifications scheduled on your phone. They're only scheduled if you
+  allow notifications, and nothing about them is sent to us. SignSmart doesn't refer you to lenders.</p>
 
   <h2>Camera and photos</h2>
   <p>SignSmart asks for camera or photo library access only when you choose to scan a photo. It only uses the image you
@@ -64,7 +92,8 @@
   <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 
   <h2>Sharing</h2>
-  <p>If you copy or share a message to a dealer, nothing is sent anywhere unless you choose where to send it.</p>
+  <p>If you copy or share a message to a dealer, nothing is sent anywhere unless you choose where to send it.
+  Second-opinion links are described above.</p>
 
   <h2>What we don't do</h2>
   <ul>
@@ -75,7 +104,7 @@
 
   <h2>Deleting your data</h2>
   <p>In the app, go to <strong>Settings → Delete all my data</strong> to permanently delete your saved deals and settings
-  from your phone. Deleting the app also removes them. The random ID in the iPhone Keychain stays, even after "Delete
+  from your phone, along with any second-opinion links you made. You can also delete a single link from its deal. Deleting the app removes the data on your phone; a link you made and didn't delete still expires within 30 days. The random ID in the iPhone Keychain stays, even after "Delete
   all my data" or reinstalling the app. To delete the records tied to it (the scan counts on our server and the purchase
   record at RevenueCat), email <a href="mailto:auracheck.app@gmail.com">auracheck.app@gmail.com</a>.</p>
 
