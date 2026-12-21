@@ -7,7 +7,7 @@
 <body><main>
   <a class="brand" href="./">SIGNSMART</a>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective December 9, 2026</p>
+  <p class="meta">Effective December 21, 2026</p>
 
   <p class="note">The short version: when you scan a dealer quote, it's sent to Anthropic's Claude AI to be read and
   explained. Our server doesn't keep your quote. Anthropic, which provides the AI, automatically deletes it within 30
@@ -65,6 +65,10 @@
   <p>The same random ID is used for purchases (see below). Because it's stored in the Keychain, it stays on your iPhone
   even after you use "Delete all my data" or delete and reinstall the app.</p>
 
+  <h2>Usage stats</h2>
+  <p>We count anonymous app steps (like "scan finished" or "paywall opened") to improve the app; no quote contents,
+  names or amounts, and you can turn it off in Settings → Share anonymous usage stats.</p>
+
   <h2>What stays on your phone</h2>
   <p>Your state, your onboarding answers, deals you save and your settings are stored only on your device. We don't keep
   them on our server. Your state and first-car answer are sent with each scan, as described above, and aren't stored.
@@ -87,7 +91,9 @@
   <p>Purchases are processed by Apple. We use RevenueCat to manage the Deal Pass. The app gives RevenueCat the same random
   ID it uses for scan counts, and RevenueCat receives your purchase status from the App Store, along with basic technical information
   (such as device model, operating system version, app version, country and IP address) so it can confirm purchases
-  and unlock paid features. RevenueCat does not receive your quotes. We do not receive your payment details. See
+  and unlock paid features. RevenueCat also receives Apple's AdServices attribution token, which it uses to measure
+  whether a purchase came from an Apple Ads campaign; this doesn't use the App Tracking Transparency prompt, and it
+  isn't used to track you across other companies' apps or websites. RevenueCat does not receive your quotes. We do not receive your payment details. See
   <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a> and
   <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 
